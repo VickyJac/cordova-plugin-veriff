@@ -146,6 +146,9 @@ extension VeriffSDKCDV: @preconcurrency VeriffSdkDelegate{
         let pluginResult = CDVPluginResult(status: CDVCommandStatus_OK, messageAs: resultObject)
         commandDelegate.send(pluginResult, callbackId: callbackId)
     }
+    // Required by VeriffSDK 9+ protocol. NFC not used, so these are empty.
+   func nfcDataExtracted(_ data: VeriffSdk.NFCData) { }
+   func nfcDataExtractionFailed() { }
 
 }
 
