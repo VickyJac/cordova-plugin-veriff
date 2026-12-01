@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin id="cordova-plugin-veriffnfc" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0">
+  <name>VeriffNFC</name>
+  <author>Veriff</author>
+  <platform name="ios">
+    <podspec>
+      <config>
+        <source url="https://github.com/CocoaPods/Specs.git"/>
+      </config>
+      <pods use-frameworks="true">
+        <pod name="VeriffNFCSDK" spec="~> 8.0" />
+      </pods>
+    </podspec>
+  </platform>
+</plugin>
