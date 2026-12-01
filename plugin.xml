@@ -23,6 +23,7 @@
   <platform name="ios">
     <config-file target="config.xml" parent="/*">
       <preference name="UseLegacySwiftLanguageVersion" value="true" />
+      <preference name="UseSwiftLanguageVersion" value="5" />
       <feature name="Veriff">
         <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
       </feature>
