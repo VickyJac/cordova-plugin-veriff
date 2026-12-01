@@ -31,7 +31,7 @@
     <source-file src="src/ios/VeriffSDKCDV.swift"/>
     <podspec>
       <config>
-        <source url="https://cdn.cocoapods.org/>
+        <source url="https://cdn.cocoapods.org/" />
       </config>
       <pods use-frameworks="true">
         <pod name="VeriffSDK" spec="~> 10.5.1" />
