@@ -26,7 +26,6 @@
         <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
       </feature>
     </config-file>
-    <preference name="UseLegacySwiftLanguageVersion" value="true" />
     <source-file src="src/ios/VeriffSDKCDV.swift"/>
     <podspec>
       <config>
