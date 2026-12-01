@@ -21,7 +21,6 @@
   </platform>
 
   <platform name="ios">
-    <preference name="SwiftVersion" value="5.0" />
     <config-file target="config.xml" parent="/*">
       <feature name="Veriff">
         <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
