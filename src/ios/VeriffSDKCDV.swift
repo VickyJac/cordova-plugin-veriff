@@ -98,7 +98,7 @@ class VeriffSDKCDV: CDVPlugin {
     }
 }
 
-extension VeriffSDKCDV: VeriffSdkDelegate{
+extension VeriffSDKCDV: @preconcurrency VeriffSdkDelegate{
     
     func sessionDidEndWithResult(_ result: VeriffSdk.Result) {
         switch result.status {
