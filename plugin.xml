@@ -22,6 +22,8 @@
 
   <platform name="ios">
     <config-file target="config.xml" parent="/*">
+      <preference name="SwiftVersion" value="5"/>
+      <preference name="deployment-target" value="15.0"/>
       <feature name="Veriff">
         <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
       </feature>
@@ -29,7 +31,7 @@
     <source-file src="src/ios/VeriffSDKCDV.swift"/>
     <podspec>
       <config>
-        <source url="https://github.com/CocoaPods/Specs.git"/>
+        <source url="https://cdn.cocoapods.org/>
       </config>
       <pods use-frameworks="true">
         <pod name="VeriffSDK" spec="~> 10.5.1" />
