@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin id="cordova-plugin-veriff" version="4.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+  <name>Veriff</name>
+  <author>Veriff</author>
+
+  <js-module name="Veriff" src="www/Veriff.js">
+    <clobbers target="cordova.plugins.Veriff" />
+  </js-module>
+
+  <platform name="android">
+    <config-file parent="/*" target="res/xml/config.xml">
+      <preference name="GradlePluginKotlinEnabled" value="true" />
+      <feature name="Veriff">
+        <param name="android-package" value="com.veriff.cordova.Veriff" />
+      </feature>
+    </config-file>
+    <config-file parent="/*" target="AndroidManifest.xml"></config-file>
+    <source-file src="src/android/Veriff.java" target-dir="java/com/veriff/cordova" />
+    <framework src="src/android/cordova_plugin_veriff.gradle" custom="true" type="gradleReference" />
+  </platform>
+
+  <platform name="ios">
+    <config-file target="config.xml" parent="/*">
+      <feature name="Veriff">
+        <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
+      </feature>
+    </config-file>
+    <dependency id="cordova-plugin-add-swift-support" spec="~2.0.2" />
+    <source-file src="src/ios/VeriffSDKCDV.swift"/>
+    <podspec>
+      <config>
+        <source url="https://github.com/CocoaPods/Specs.git"/>
+      </config>
+      <pods use-frameworks="true">
+        <pod name="VeriffSDK" spec="~> 10.5.1" />
+      </pods>
+    </podspec>
+  </platform>
+</plugin>

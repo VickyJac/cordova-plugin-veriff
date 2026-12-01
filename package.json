@@ -1,0 +1,30 @@
+{
+  "name": "@veriff/cordova-plugin-veriff",
+  "version": "4.0.0",
+  "description": "Cordova Plugin for Veriff identity verification",
+  "homepage": "https://www.veriff.com",
+  "bugs": {
+    "email": "support@veriff.com"
+  },
+  "main": "index.js",
+  "author": {
+    "name": "Veriff",
+    "email": "support@veriff.com",
+    "url": "https://www.veriff.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cordova",
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios",
+    "veriff"
+  ],
+  "cordova": {
+    "id": "cordova-plugin-veriff",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  }
+}
