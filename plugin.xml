@@ -26,7 +26,10 @@
         <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
       </feature>
     </config-file>
-    <dependency id="cordova-plugin-add-swift-support" spec="~2.0.2" />
+    <dependency
+   id="cordova-plugin-add-swift-support"
+   url="https://github.com/OutSystems/cordova-plugin-add-swift-support.git#2.0.3-OS1"
+    />
     <source-file src="src/ios/VeriffSDKCDV.swift"/>
     <podspec>
       <config>
