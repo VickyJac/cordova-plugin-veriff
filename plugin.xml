@@ -21,14 +21,13 @@
   </platform>
 
   <platform name="ios">
+       <dependency id="cordova-plugin-add-swift-support" version="2.0.2"/>
     <config-file target="config.xml" parent="/*">
-      <preference name="UseLegacySwiftLanguageVersion" value="true" />
-      <preference name="UseSwiftLanguageVersion" value="5" />
       <feature name="Veriff">
         <param name="ios-package" value="VeriffSDKCDV" onload="true"/>
       </feature>
     </config-file>
-    <dependency id="cordova-plugin-add-swift-support" version="2.0.2"/>
+    <header-file src ="src/ios/Verif-Bridging-Header.h" type="BridgingHeader" />
     <source-file src="src/ios/VeriffSDKCDV.swift"/>
     <podspec>
       <config>
